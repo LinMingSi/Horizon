@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 猫猫每日简报
+title: 每日简报
 ---
 
 ## 文档
